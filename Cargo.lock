@@ -905,9 +905,9 @@ checksum = "68f5acb362a0e75c2a963532fa7fabf13dff81626dc494df16488d30befcbea0"
 
 [[package]]
 name = "scc"
-version = "3.9.5"
+version = "3.9.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "87b0f43e66c06c5d0ee152d0e7aac00dbfb925827042d22ef3cea7d9b08be208"
+checksum = "a4addc92f8f5b15c354d15759daec02150ec02f3deaf51be05e93ec49109c105"
 dependencies = [
  "saa",
  "sdd",
